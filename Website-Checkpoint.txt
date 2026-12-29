@@ -1,0 +1,94 @@
+DAVID STREMIC WEBSITE - PROJECT CHECKPOINTS
+Last updated: 2026-12-01
+Project folder: C:\Users\Oscar.Blake\Desktop\David-Website
+
+LIVE AND SOCIAL LINKS
+- Website: https://davidstremic.netlify.app/
+- Instagram: https://www.instagram.com/davidstremic
+- TikTok: https://www.tiktok.com/@stremco
+- LinkedIn: https://www.linkedin.com/in/david-c-stremic-7a00676/
+- SHAA Holdings: https://www.shaaholdings.com/
+
+CHECKPOINT HISTORY
+
+[2026-12-08] Site review and refreshed deployment package
+- Compared the current root source with the older deploy copy; the root had the latest SEO metadata, Netlify enquiry form, property slideshow, and layout updates.
+- Refreshed the deploy copy from the current root files and updated the sitemap last-modified date.
+- Reviewed the title (42 characters), description (137 characters), canonical URL, Open Graph/Twitter tags, and Person/Organization JSON-LD; the JSON-LD parses successfully.
+- Tested the local slideshow controls and East Tennessee filter, confirmed property images load, confirmed the Google map resolves to the Nashville office, and checked mobile width at 390px with no horizontal overflow.
+- Confirmed the local enquiry form has Netlify POST markup, required-field validation, and spam honeypot. No real submission was sent.
+- Live-site check: homepage, CSS, JS, and sitemap return HTTP 200, but the live homepage is the older build without the David-specific metadata or Netlify form; a property image and hero video return HTTP 404.
+- Prepared and verified `C:\Users\Oscar.Blake\Desktop\David-Website-Netlify.zip` (27 files, 9.72 MB) from the refreshed deploy copy. The live site has not been changed by this review.
+- After publishing, configure Netlify form notifications for david@shaaholdings.com and hector.cole@nsolbpo.com (Outlook). Email delivery cannot be confirmed until this is configured and a real test submission is made.
+- Performance review: 15 local WebP property images total about 1.23 MB; the three video files total about 8.68 MB. Property images and the portfolio video are deferred/lazy-loaded. A Lighthouse/Core Web Vitals run was not performed.
+
+[2026-12-01] Social links and live settings
+- Added Instagram, TikTok, and LinkedIn links to the footer in the root and deploy copies.
+- Added David's social profiles to the Person structured-data sameAs settings.
+- Updated the sitemap last-modified date.
+- Added preconnect settings for the icon CDN.
+- Added Netlify cache headers for CSS, JavaScript, JPG, WebP, video, and property assets.
+- Preserved security headers for content type, referrer, and frame protection.
+- Synced the root and deploy copies for the social and structured-data changes.
+- Removed the empty homepage.html source file because Netlify redirects /homepage.html to the canonical root URL.
+- Live deployment verification: https://davidstremic.netlify.app/ returned HTTP 200 from Netlify.
+- Live HTML SHA-256: A27909AE322F05AC428420A3E1063FCB514015689DF04590.
+- Local root HTML and live HTML have different content and sizes.
+- The live HTML currently does not contain the new Instagram, TikTok, or LinkedIn profile links.
+- No Git folder or Netlify upload metadata was found in this project folder, so this current folder has not been confirmed as the uploaded Netlify source.
+- Deployment attempt stopped by request: the user left the browser session as-is and logged in with the Hector Cole profile.
+- Automated browser access could not reuse the Hector Cole signed-in Chrome session or submit credentials.
+- The live Netlify project was not changed during this attempt.
+- [2026-12-01] Deployment diagnosis
+- The uploaded URL in the screenshot was not the intended davisstremic.netlify.app domain; it was a random Netlify preview/private project URL.
+- The original domain is currently not resolving and now needs redeployment to the existing davidstremic Netlify project.
+- Missing property pictures indicate a partial or wrong deployment package.
+- Added inline SVG Instagram and LinkedIn icons so social links do not depend on the external icon script.
+- Rebuilt David-Website-Netlify.zip with 27 files, including properties and videos.
+- Created a clean manual-upload package at C:\Users\Oscar.Blake\Desktop\David-Website-Netlify
+- Created C:\Users\Oscar.Blake\Desktop\David-Website-Netlify.zip (about 9.72 MB)
+- The package contains only index.html, styles.css, script.js, Netlify settings, SEO files, posters, properties, and videos.
+
+[Previous website build] Core page created
+- Built the David Stremic / SHAA Holdings single-page website.
+- Added navigation, hero, introduction, biography, portfolio, property listings, contact, map, and footer sections.
+- Added region filtering for Middle and East Tennessee property listings.
+- Added responsive desktop/mobile layouts and mobile navigation.
+- Added lazy-loaded property images and map loading.
+- Added reduced-motion and in-view video behavior.
+- Added SEO title, description, canonical URL, Open Graph, Twitter card, and Person/Organization JSON-LD metadata.
+- Added Netlify redirects for old or deploy-style paths.
+- Added robots.txt and sitemap.xml.
+- Added 15 property listings using local WebP image assets.
+- Added mobile and desktop hero videos plus a portfolio-loop video.
+
+CURRENT SETTINGS
+- Publish source: project root (.)
+- Primary HTML: index.html
+- Deployment copy: deploy/index.html
+- Styles: styles.css
+- JavaScript: script.js
+- Live URL: https://davidstremic.netlify.app/
+- Canonical URL: https://davidstremic.netlify.app/
+- Sitemap: https://davidstremic.netlify.app/sitemap.xml
+- Contact: david@shaaholdings.com
+- Phone: (615) 645-5867
+
+PERFORMANCE AND LIVE-UPDATE NOTES
+- Root-level MP4 source samples are not referenced by the live page and do not affect normal page loading.
+- The live page uses compressed local assets in videos/, properties/, and posters in the project root.
+- Property images use lazy loading and async decoding.
+- The portfolio and map embed use lazy loading where supported.
+- Videos pause outside the viewport and when reduced-motion or page visibility settings apply.
+- CSS and JavaScript now have short revalidation cache lifetimes for faster live updates.
+- Images and videos use long-lived immutable cache settings. Replace an asset with a new filename to force a fresh cache entry.
+- Deploy copy and Netlify settings should remain synchronized with the root copy.
+
+FUTURE CHECKPOINT TEMPLATE
+[YYYY-MM-DD] Change title
+- Files changed:
+- Links updated:
+- Live settings changed:
+- Performance checks:
+- Browser/device checks:
+- Deployment result:
