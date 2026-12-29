@@ -21,4 +21,5 @@ credentials.json
 secrets.json
 
 # GitHub rejects files over 100 MB
-12576722-uhd_2560_1440_50fps.mp4
+/*.mp4
+Website-Checkpoint.txt

@@ -11,14 +11,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
     <script src="script.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header" id="top">
       <div class="nav-shell">
-        <a class="brand" href="index.html#top" aria-label="SHAA Holdings, home">
+        <a class="brand" href="/#top" aria-label="SHAA Holdings, home">
           <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
           <span class="brand-copy"><strong>SHAA</strong><small>HOLDINGS</small></span>
         </a>
@@ -26,12 +26,12 @@
           <i data-lucide="menu" aria-hidden="true"></i>
         </button>
         <nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
-          <a href="index.html#top">Home</a>
-          <a href="index.html#about">About David</a>
-          <a href="index.html#listings">Property Listings</a>
-          <a href="index.html#portfolio">Portfolio</a>
+          <a href="/#top">Home</a>
+          <a href="/#about">About David</a>
+          <a href="/#listings">Property Listings</a>
+          <a href="/#portfolio">Portfolio</a>
           <a href="blogs.html" aria-current="page">Blogs</a>
-          <a class="nav-cta" href="index.html#contact">Contact <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+          <a class="nav-cta" href="/#contact">Contact <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
         </nav>
       </div>
     </header>
@@ -57,35 +57,35 @@
 
           <div class="blog-grid">
             <article class="blog-card">
-              <div class="blog-card-image">
+              <a class="blog-card-image" href="retail-property-operations.html">
                 <img src="portfolio-poster.jpg" alt="Commercial retail property" loading="lazy">
                 <span>Property Operations</span>
-              </div>
+              </a>
               <div class="blog-card-body">
                 <time datetime="2026-12-08">December 8, 2026</time>
-                <h3>What consistent retail property operations look like</h3>
+                <h3><a href="retail-property-operations.html">What consistent retail property operations look like</a></h3>
                 <p>Strong operations begin with clear accountability, proactive maintenance, and a dependable tenant experience.</p>
               </div>
             </article>
             <article class="blog-card">
-              <div class="blog-card-image">
+              <a class="blog-card-image" href="protecting-long-term-value.html">
                 <img src="hero-poster.jpg" alt="Tennessee commercial property" loading="lazy">
                 <span>Asset Management</span>
-              </div>
+              </a>
               <div class="blog-card-body">
                 <time datetime="2026-11-20">November 20, 2026</time>
-                <h3>Protecting long-term value across a portfolio</h3>
+                <h3><a href="protecting-long-term-value.html">Protecting long-term value across a portfolio</a></h3>
                 <p>Asset stewardship balances immediate needs with thoughtful planning for the long-term performance of each center.</p>
               </div>
             </article>
             <article class="blog-card">
-              <div class="blog-card-image blog-card-image-accent">
+              <a class="blog-card-image blog-card-image-accent" href="owner-tenant-partnerships.html">
                 <img src="david-stremic.jpg" alt="David C. Stremic" loading="lazy">
                 <span>Tenant Relations</span>
-              </div>
+              </a>
               <div class="blog-card-body">
                 <time datetime="2026-10-29">October 29, 2026</time>
-                <h3>Building productive owner and tenant partnerships</h3>
+                <h3><a href="owner-tenant-partnerships.html">Building productive owner and tenant partnerships</a></h3>
                 <p>Good relationships are built through early communication, clear expectations, and responsive coordination.</p>
               </div>
             </article>
@@ -96,13 +96,15 @@
 
     <footer class="site-footer" id="privacy">
       <div class="page-width footer-top">
-        <a class="brand brand-footer" href="index.html#top" aria-label="SHAA Holdings, back to top">
+        <a class="brand brand-footer" href="/#top" aria-label="SHAA Holdings, back to top">
           <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
           <span class="brand-copy"><strong>SHAA</strong><small>HOLDINGS</small></span>
         </a>
         <p>Built on Tennessee ground.<br>Run by family.</p>
-        <div class="footer-nav"><a href="index.html#top">Home</a><a href="index.html#about">About David</a><a href="index.html#listings">Property Listings</a><a href="index.html#portfolio">Portfolio</a><a href="blogs.html">Blogs</a><a href="index.html#contact">Contact</a></div>
+        <div class="footer-nav"><a href="/#top">Home</a><a href="/#about">About David</a><a href="/#listings">Property Listings</a><a href="/#portfolio">Portfolio</a><a href="blogs.html">Blogs</a><a href="/#contact">Contact</a></div>
         <div class="footer-social">
+          <a href="https://www.instagram.com/davidstremic" aria-label="David Stremic on Instagram" target="_blank" rel="noopener noreferrer"><i data-lucide="instagram" aria-hidden="true"></i></a>
+          <a href="https://www.tiktok.com/@stremco" aria-label="David Stremic on TikTok" target="_blank" rel="noopener noreferrer"><i data-lucide="music-2" aria-hidden="true"></i></a>
           <a href="https://www.linkedin.com/in/david-c-stremic-7a00676/" aria-label="David C. Stremic on LinkedIn" target="_blank" rel="noopener noreferrer"><i data-lucide="linkedin" aria-hidden="true"></i></a>
           <a href="https://www.shaaholdings.com/" aria-label="SHAA Holdings website" target="_blank" rel="noopener noreferrer"><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
         </div>
